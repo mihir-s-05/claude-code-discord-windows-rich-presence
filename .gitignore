@@ -1,0 +1,30 @@
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build output dirs
+bin/
+
+# Local temp/work dirs
+.tmp/
+*.tmp
+*~
+*.swp
+
+# Claude local settings
+.claude/*.local.json
+.claude/settings.local.json
+
+# Logs
+*.log
+logs/

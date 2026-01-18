@@ -1,0 +1,17 @@
+{
+  "name": "clawd-presence",
+  "owner": {
+    "name": "local"
+  },
+  "metadata": {
+    "description": "Discord Rich Presence for Claude Code (Windows)"
+  },
+  "plugins": [
+    {
+      "name": "clawd-presence",
+      "source": "./",
+      "description": "Show your Claude Code session on Discord",
+      "version": "0.1.2"
+    }
+  ]
+}

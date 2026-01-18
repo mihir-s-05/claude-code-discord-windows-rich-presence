@@ -1,0 +1,21 @@
+{
+  "discord": {
+    "clientId": "YOUR_CLIENT_ID",
+    "largeImageKey": "clawd",
+    "largeImageText": "Claude Code",
+    "smallImageKey": "terminal",
+    "smallImageText": "Windows"
+  },
+  "privacy": {
+    "showRepo": true,
+    "showBranch": true,
+    "showToolName": true
+  },
+  "behavior": {
+    "onSessionEnd": "clear",
+    "updateDebounceMs": 100
+  },
+  "logging": {
+    "level": "INFO"
+  }
+}
